@@ -1,0 +1,71 @@
+/* Custom app styles */
+
+body {
+  background-color: #f6f8fa;
+  color: #2b3a42;
+  font-family: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.app-header {
+  background: linear-gradient(90deg,#2d6cdf,#1b4f9c);
+  color: #fff;
+  padding: .5rem 0;
+}
+.app-header .brand {
+  font-weight: 700;
+  letter-spacing: .2px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.container-card {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card.custom-card {
+  border-radius: 8px;
+  box-shadow: 0 8px 22px rgba(29,40,51,0.08);
+  border: none;
+}
+
+.card.custom-card .card-header {
+  background: transparent;
+  border-bottom: none;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.table-sm th, .table-sm td {
+  padding: .6rem .7rem;
+  vertical-align: middle;
+  font-size: .98rem;
+}
+
+.form-control-sm {
+  font-size: .95rem;
+  padding: .45rem .6rem;
+}
+
+.table thead th {
+  background: #2d6cdf;
+  color: #fff;
+  border: none;
+}
+
+.text-truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.btn-compact {
+  padding: .5rem .75rem;
+  font-size: .95rem;
+}
+
+.action-btn { margin-right: .35rem; }
+
+.pagination { margin: 0; }
+
+/* Dashboard tweaks */
+.card.custom-card .list-group-item:hover { background: rgba(45,108,223,0.04); }
+.card.custom-card .card-header { font-weight: 700; font-size: .95rem; }
+.card.custom-card p.small { margin-bottom: 0; }
+
